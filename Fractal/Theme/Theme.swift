@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Fractals design tokens: layered glass on a soft lilac ground.
+/// Fractal design tokens: layered glass on a soft lilac ground.
 /// Violet = your actions. Coral = anything your AI wrote or suggests.
 enum FX {
     static let ink = Color(hex: 0x1C1B29)

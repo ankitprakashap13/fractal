@@ -2,7 +2,7 @@ import SwiftUI
 import Observation
 
 @main
-struct FractalsApp: App {
+struct FractalApp: App {
     @State private var model = AppModel()
 
     var body: some Scene {

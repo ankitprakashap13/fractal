@@ -126,7 +126,7 @@ struct AILabView: View {
 
                     HStack(alignment: .top, spacing: 10) {
                         Image(systemName: "lock.shield.fill").foregroundStyle(FX.green)
-                        Text("Your AI runs with your key, from your phone. Messages stay end-to-end encrypted; Fractals never sees them.")
+                        Text("Your AI runs with your key, from your phone. Messages stay end-to-end encrypted; Fractal never sees them.")
                             .font(.fx(12)).foregroundStyle(FX.muted)
                     }
                     .padding(14)

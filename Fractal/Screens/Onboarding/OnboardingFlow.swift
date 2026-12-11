@@ -41,7 +41,7 @@ struct WelcomeView: View {
 
                 Spacer(minLength: 20)
 
-                Text("Fractals").font(.fx(15, .bold)).foregroundStyle(FX.violet)
+                Text("Fractal").font(.fx(15, .bold)).foregroundStyle(FX.violet)
                 Text("Your day, your people,\nyour own AI.")
                     .font(.fx(32, .bold)).foregroundStyle(FX.ink)
                     .padding(.top, 6)

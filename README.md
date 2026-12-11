@@ -1,4 +1,4 @@
-# Fractals (iOS)
+# Fractal (iOS)
 
 A social app where you bring your own AI. This is the first clickable build: every screen from the design, running on sample data. Nothing connects to a server yet.
 
@@ -9,17 +9,17 @@ You need a Mac with Xcode 15 or later.
 ```sh
 brew install xcodegen
 xcodegen generate
-open Fractals.xcodeproj
+open Fractal.xcodeproj
 ```
 
 Choose an iPhone simulator and press Run. In "Connect your AI", any key works (sample mode).
 
 ## What's inside
 
-- `Fractals/Theme`: colours, glass cards, background glows
-- `Fractals/Components`: icon buttons, AI tags, avatars, drawn sample photos
-- `Fractals/Model/SampleData.swift`: the people, chats and plans you see
-- `Fractals/Screens`: Onboarding, Today and Create, Sky, People, Chats, Groups, and Me
+- `Fractal/Theme`: colours, glass cards, background glows
+- `Fractal/Components`: icon buttons, AI tags, avatars, drawn sample photos
+- `Fractal/Model/SampleData.swift`: the people, chats and plans you see
+- `Fractal/Screens`: Onboarding, Today and Create, Sky, People, Chats, Groups, and Me
 
 | Tab | Flow |
 | --- | --- |
